@@ -218,6 +218,29 @@ html[data-lang="en"]{--fonten:1}
   .card{padding:24px}
   .phone{width:158px;flex-basis:158px}
 }
+
+@media (min-width:900px){
+  :root{--pad:56px}
+  main{max-width:1180px}
+  .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:60px;align-items:end;padding:124px 0 40px}
+  .hero .kicker{grid-column:1/-1}
+  .hero h1{grid-column:1;margin:0;font-size:clamp(64px,7.4vw,120px)}
+  .hero .lede{grid-column:2;margin:0 0 8px;font-size:19px;max-width:40ch}
+  .hero .meta{grid-column:2;margin-top:20px}
+  .hero .hint{grid-column:1/-1;justify-self:start;margin-top:32px}
+  section{padding:68px 0}
+  .shead{margin-bottom:34px;gap:22px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  .card{margin-bottom:0;padding:26px}
+  .phone{width:138px;flex-basis:138px}
+  .tracks li{font-size:16px;padding:15px 0}
+  .rows{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+  .rows li{border-bottom:0;margin-bottom:0;padding-bottom:0;font-size:15.5px}
+  .contact{padding:86px 0 60px}
+  .contact h2{font-size:46px}
+  #list{padding:96px 15vw 80px}
+  #list li{font-size:15.5px}
+}
 @media (prefers-reduced-motion:reduce){
   #night,#glow{transition:none}
 }
@@ -270,7 +293,7 @@ html[data-lang="en"]{--fonten:1}
         <p><span class="ar">أربع مشاريع شغالة على النت دلوقتي</span><span class="en">Four projects live right now</span></p>
       </div>
     </div>
-
+    <div class="cards">
     <article class="card">
       <div class="top">
         <h3>Sakr World<span class="ar">عالم صقر</span><span class="en">My own app</span></h3>
@@ -381,6 +404,7 @@ html[data-lang="en"]{--fonten:1}
       <a class="url" href="https://mahmoudkitchen.github.io/" target="_blank" rel="noopener"><span dir="ltr">mahmoudkitchen.github.io ↗</span></a>
       <p class="urlsub"><span class="ar">شغال · لسه بتتطوّر</span><span class="en">Live · still growing</span></p>
     </article>
+    </div>
   </section>
 
   <section>
@@ -443,8 +467,30 @@ html[data-lang="en"]{--fonten:1}
     </ul>
   </section>
 
+
+  <section>
+    <div class="shead">
+      <div class="num">05</div>
+      <div class="txt">
+        <h2><span class="ar">الأمن السيبراني و IT</span><span class="en">Cybersecurity &amp; IT</span></h2>
+        <p><span class="ar">مجالات بشتغل فيها وبكمّل تعلّم فيها</span><span class="en">Fields I work in and keep studying</span></p>
+      </div>
+    </div>
+    <ul class="tracks">
+      <li class="done"><span class="ar">مسار «أمنك الرقمي» في أكاديمية صقر</span><span class="en">The "Your digital security" track in Sakr Academy</span><span class="st"><span class="ar">١٠ حلقات · مكتمل</span><span class="en">10 eps · done</span></span></li>
+      <li><span class="ar">«الخلية»: أدوات سيبرانية جوّه عالم صقر، ونشرة أمن سيبراني أسبوعية على تيليجرام</span><span class="en">"El Khalia": cyber tools inside Sakr World, plus a weekly security newsletter on Telegram</span><span class="st"><span class="ar">شغّال</span><span class="en">Live</span></span></li>
+      <li><span class="ar">«قصة الأمان»: لعبة قصة تفاعلية ٢٥ مشهد عن الأمان الرقمي</span><span class="en">"Aman Story": a 25-scene interactive story game about staying safe online</span><span class="st"><span class="ar">منشورة</span><span class="en">Shipped</span></span></li>
+      <li><span class="ar">IT: نشر واستضافة المواقع (GitHub Pages و Cloudflare)، الدومينات والـ DNS، والنسخ الاحتياطي</span><span class="en">IT: hosting and deploying sites (GitHub Pages, Cloudflare), domains and DNS, backups</span><span class="st"><span class="ar">شغّال</span><span class="en">Live</span></span></li>
+      <li><span class="ar">تمرين على TryHackMe ولابات على الشبكات</span><span class="en">Practice on TryHackMe and networking labs</span><span class="st"><span class="ar">بكمّل</span><span class="en">Ongoing</span></span></li>
+    </ul>
+    <p class="note">
+      <span class="ar">مجالات بشتغل فيها وبكمّل فيها، مش ألقاب.</span>
+      <span class="en">Fields I work in and keep studying, not titles.</span>
+    </p>
+  </section>
+
   <section class="contact">
-    <div class="kicker" style="justify-content:center"><span class="ar">٠٥ · تواصل</span><span class="en">05 · Contact</span></div>
+    <div class="kicker" style="justify-content:center"><span class="ar">٠٦ · تواصل</span><span class="en">06 · Contact</span></div>
     <h2><span class="ar">عندك فكرة عايزها تبقى تطبيق؟</span><span class="en">Got an idea that should be an app?</span></h2>
     <p><span class="ar">ابعتلي على واتساب وقولّي عايز إيه.</span><span class="en">Message me on WhatsApp and tell me what you need.</span></p>
     <a class="wa" href="https://wa.me/201154655875" target="_blank" rel="noopener">
@@ -489,6 +535,15 @@ html[data-lang="en"]{--fonten:1}
     <li><b><span class="ar">بايثون · شغّال</span><span class="en">Python · running</span></b></li>
     <li><small><span class="ar">الشهادة شهادة إتمام من الأكاديمية، مش معتمدة من جهة خارجية.</span><span class="en">Certificates are the academy's own completion certificates, not accredited.</span></small></li>
   </ul>
+  <h3><span class="ar">الأمن السيبراني و IT</span><span class="en">Cybersecurity &amp; IT</span></h3>
+  <ul>
+    <li><b><span class="ar">مسار «أمنك الرقمي»: ١٠ حلقات، مكتمل</span><span class="en">"Your digital security" track: 10 episodes, done</span></b></li>
+    <li><b><span class="ar">«الخلية» + نشرة أمن سيبراني أسبوعية على تيليجرام</span><span class="en">"El Khalia" tools + a weekly security newsletter on Telegram</span></b></li>
+    <li><b><span class="ar">«قصة الأمان»: لعبة ٢٥ مشهد</span><span class="en">"Aman Story": a 25-scene game</span></b></li>
+    <li><b><span class="ar">IT: استضافة ونشر المواقع، الدومينات والـ DNS، النسخ الاحتياطي</span><span class="en">IT: hosting and deploying sites, domains and DNS, backups</span></b></li>
+    <li><b><span class="ar">تمرين على TryHackMe ولابات شبكات</span><span class="en">TryHackMe practice and networking labs</span></b></li>
+    <li><small><span class="ar">مجالات بشتغل فيها وبكمّل فيها، مش ألقاب.</span><span class="en">Fields I work in and keep studying, not titles.</span></small></li>
+  </ul>
   <h3><span class="ar">تواصل</span><span class="en">Contact</span></h3>
   <ul><li><b><a href="https://wa.me/201154655875" target="_blank" rel="noopener">WhatsApp</a></b></li></ul>
 </div>
@@ -501,7 +556,7 @@ html[data-lang="en"]{--fonten:1}
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var vw=innerWidth, vh=innerHeight;
-  var r = vw<560 ? 132 : 210;
+  var r = vw<560 ? 132 : (vw<900 ? 210 : 300);
   root.style.setProperty('--r', r+'px');
 
   var x=vw*0.5, y=vh*0.34, tx=x, ty=y, last=Date.now(), pressed=false;
@@ -512,7 +567,7 @@ html[data-lang="en"]{--fonten:1}
   window.addEventListener('touchstart',function(e){ pressed=true; move(e.touches[0].clientX,e.touches[0].clientY); },{passive:true});
   window.addEventListener('touchmove',function(e){ move(e.touches[0].clientX,e.touches[0].clientY); },{passive:true});
   window.addEventListener('touchend',function(){ pressed=false; },{passive:true});
-  window.addEventListener('resize',function(){ vw=innerWidth; vh=innerHeight; r=vw<560?132:210; root.style.setProperty('--r', r+'px'); });
+  window.addEventListener('resize',function(){ vw=innerWidth; vh=innerHeight; r=vw<560?132:(vw<900?210:300); root.style.setProperty('--r', r+'px'); });
 
   var px=-1, py=-1;
   function frame(){
